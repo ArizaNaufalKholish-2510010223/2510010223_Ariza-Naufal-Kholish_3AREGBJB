@@ -1,0 +1,7 @@
+body { background: #f7f9fc; }
+main { min-height: calc(100vh - 56px); }
+.card { box-shadow: 0 2px 12px rgb(22 39 69 / 5%); }
+section { scroll-margin-top: 5rem; }
+@media (min-width: 992px) {
+  .sidebar { top: 4.5rem; }
+}
